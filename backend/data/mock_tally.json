@@ -1,0 +1,32 @@
+[
+  {
+    "shop_id": "SHOP_01",
+    "shop_name": "T-Nagar Mart",
+    "region": "Chennai South",
+    "product": "Dove Soap",
+    "billing_count": 10,
+    "min_threshold": 5,
+    "default_restock_qty": 20,
+    "email": "sr26072005@gmail.com"
+  },
+  {
+    "shop_id": "SHOP_02",
+    "shop_name": "Adyar General Store",
+    "region": "Chennai South",
+    "product": "Dove Soap",
+    "billing_count": 2,
+    "min_threshold": 5,
+    "default_restock_qty": 20,
+    "email": "sr26072005@gmail.com"
+  },
+  {
+    "shop_id": "SHOP_03",
+    "shop_name": "Anna Nagar Plaza",
+    "region": "Chennai North",
+    "product": "Dove Soap",
+    "billing_count": 15,
+    "min_threshold": 5,
+    "default_restock_qty": 20,
+    "email": "sr26072005@gmail.com"
+  }
+]
